@@ -1,15 +1,41 @@
 {
   "date_iso": "2026-12-17",
+  "edition_tag": "FRONTIER INTELLIGENCE EDITION",
   "issue_date": "Thursday, December 17, 2026",
   "coverage_window": "Dec 14 – Dec 17, 2026",
   "cover_headline": "Google Launches Gemini Titanium, a Vetted-Only Frontier Cyber Model",
   "cover_summary": "On December 16, Google DeepMind unveiled Gemini Titanium, its first model built solely for cybersecurity. Rather than releasing it to the public, Google placed Titanium behind Fairwind Beacon, a stricter tier for vetted…",
+  "editors_note": "Frontier AI turned to cyber defense and viral video demos this week: Google gated Gemini Titanium to vetted defenders, while unverified Astra clips claimed PIN and handwriting inference. Robots focused on execution—SMASH played ping-pong on onboard cameras and openpilot 1.0 shipped.",
   "highlights": [
     "SMASH Humanoid Plays Table Tennis Outdoors With Only Onboard Cameras",
     "Agility Robotics Reports $183M 2026 Expenses and 'Negligible' Revenue",
     "GPT-6.3 Astra Test Claims Hidden Phone PIN Guessed in 4 of 5 Videos",
     "Ex-Researchers Allege OpenAI and Anthropic Bent Safety Standards to Stay Competitive"
   ],
+  "kpis": [
+    {
+      "value": "92.2%",
+      "label": "Gemini Titanium SEC-bench Pro Score",
+      "accent": "blue"
+    },
+    {
+      "value": "140",
+      "label": "Previously Unknown Chromium Flaws Found",
+      "accent": "purple"
+    },
+    {
+      "value": "$183M",
+      "label": "Agility Robotics Expected 2026 Expenses",
+      "accent": "amber"
+    },
+    {
+      "value": "1.0",
+      "label": "openpilot End-to-End Release",
+      "accent": "teal"
+    }
+  ],
+  "hero_image_file": "assets/hero.jpg",
+  "hero_credit_label": "Photo via IEEE Spectrum / KinetixAI & The University of Hong Kong",
   "story_count": 17,
   "html_file": "index.html",
   "pdf_file": "robotics_ai_newsletter_2026-12-17.pdf",
