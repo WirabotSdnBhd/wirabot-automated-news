@@ -1,0 +1,20 @@
+{
+  "date_iso": "2026-12-17",
+  "issue_date": "Thursday, December 17, 2026",
+  "coverage_window": "Dec 14 – Dec 17, 2026",
+  "cover_headline": "Google Launches Gemini Titanium, a Vetted-Only Frontier Cyber Model",
+  "cover_summary": "On December 16, Google DeepMind unveiled Gemini Titanium, its first model built solely for cybersecurity. Rather than releasing it to the public, Google placed Titanium behind Fairwind Beacon, a stricter tier for vetted…",
+  "highlights": [
+    "SMASH Humanoid Plays Table Tennis Outdoors With Only Onboard Cameras",
+    "Agility Robotics Reports $183M 2026 Expenses and 'Negligible' Revenue",
+    "GPT-6.3 Astra Test Claims Hidden Phone PIN Guessed in 4 of 5 Videos",
+    "Ex-Researchers Allege OpenAI and Anthropic Bent Safety Standards to Stay Competitive"
+  ],
+  "story_count": 17,
+  "html_file": "index.html",
+  "pdf_file": "robotics_ai_newsletter_2026-12-17.pdf",
+  "pdf_size_bytes": 790542,
+  "mp3_file": "robotics_ai_podcast_2026-12-17.mp3",
+  "mp3_size_bytes": 6948800,
+  "podcast_status": "ok"
+}
