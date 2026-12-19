@@ -50,8 +50,10 @@ body {
   background: var(--bg);
   color: var(--ink);
   line-height: 1.6;
-  padding-bottom: 92px;
+  padding-bottom: 24px;
+  transition: padding-bottom 0.2s ease;
 }
+body.has-player-open { padding-bottom: 96px; }
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -469,12 +471,14 @@ img { display: block; max-width: 100%; }
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 6px 16px;
+  align-items: baseline;
+  gap: 4px 16px;
   margin-top: 10px;
   font-size: 0.8rem;
   color: var(--muted);
   line-height: 1.4;
 }
+.hero-figure figcaption > span:first-child { flex: 1 1 280px; }
 .hero-credit { color: var(--accent); white-space: nowrap; }
 
 /* KPIs */
@@ -1395,6 +1399,7 @@ img { display: block; max-width: 100%; }
   function playTrack(src, title, eyebrow) {
     if (!src) return;
     dock.classList.add('is-open');
+    document.body.classList.add('has-player-open');
     if (activeSrc === src) {
       if (audio.paused) audio.play().catch(function () {});
       else audio.pause();
@@ -1440,6 +1445,7 @@ img { display: block; max-width: 100%; }
   document.getElementById('pClose').addEventListener('click', function () {
     audio.pause();
     dock.classList.remove('is-open');
+    document.body.classList.remove('has-player-open');
     syncButtons();
   });
   seek.addEventListener('input', function () {
