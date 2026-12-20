@@ -590,6 +590,37 @@ img { display: block; max-width: 100%; }
   box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
 }
 
+/* Month Grouping */
+.month-group {
+  margin-bottom: 32px;
+}
+.month-group:last-child {
+  margin-bottom: 0;
+}
+.month-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.month-title {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+.month-count {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
 /* Editions Grid */
 .editions-grid {
   display: grid;
@@ -812,7 +843,13 @@ img { display: block; max-width: 100%; }
         </div>
         <input id="archiveSearch" class="search-input" type="search" placeholder="Search editions &amp; episodes…" aria-label="Search editions and episodes" />
       </div>
-      <div class="editions-grid">
+      <div class="months-wrap">
+      <div class="month-group" data-month-group="2026-12">
+        <div class="month-header">
+          <h3 class="month-title">December 2026</h3>
+          <span class="month-count">1 edition</span>
+        </div>
+        <div class="editions-grid">
         <article class="ed-card" data-search="2026-12-17 thursday, december 17, 2026 google launches gemini titanium, a vetted-only frontier cyber model on december 16, google deepmind unveiled gemini titanium, its first model built solely for cybersecurity. rather than releasing it to the public, google placed titanium behind fairwind beacon, a stricter tier for vetted… smash humanoid plays table tennis outdoors with only onboard cameras agility robotics reports $183m 2026 expenses and &#x27;negligible&#x27; revenue gpt-6.3 astra test claims hidden phone pin guessed in 4 of 5 videos ex-researchers allege openai and anthropic bent safety standards to stay competitive">
           <a class="ed-thumb" href="issues/2026-12-17/"><img src="issues/2026-12-17/assets/hero.jpg" alt="Google Launches Gemini Titanium, a Vetted-Only Frontier Cyber Model" loading="lazy" /></a>
           <div class="ed-body">
@@ -826,6 +863,7 @@ img { display: block; max-width: 100%; }
             </div>
           </div>
         </article></div>
+      </div></div>
     </section>
 
     <section id="podcastsSection" aria-labelledby="podcasts-heading">
@@ -835,7 +873,13 @@ img { display: block; max-width: 100%; }
           <p>Wirabot&#x27;s Automated Bi-weekly AI and Robotics Update &middot; 1 episode</p>
         </div>
       </div>
-      <div class="episodes-list">
+      <div class="months-wrap">
+      <div class="month-group" data-month-group="2026-12">
+        <div class="month-header">
+          <h3 class="month-title">December 2026</h3>
+          <span class="month-count">1 episode</span>
+        </div>
+        <div class="episodes-list">
         <div class="ep-row" data-search="2026-12-17 thursday, december 17, 2026 google launches gemini titanium, a vetted-only frontier cyber model on december 16, google deepmind unveiled gemini titanium, its first model built solely for cybersecurity. rather than releasing it to the public, google placed titanium behind fairwind beacon, a stricter tier for vetted… smash humanoid plays table tennis outdoors with only onboard cameras agility robotics reports $183m 2026 expenses and &#x27;negligible&#x27; revenue gpt-6.3 astra test claims hidden phone pin guessed in 4 of 5 videos ex-researchers allege openai and anthropic bent safety standards to stay competitive">
           <button class="ep-play" type="button"
             data-play-src="issues/2026-12-17/robotics_ai_podcast_2026-12-17.mp3"
@@ -855,12 +899,13 @@ img { display: block; max-width: 100%; }
           </div>
           <a class="btn btn-ghost btn-sm ep-dl" href="issues/2026-12-17/robotics_ai_podcast_2026-12-17.mp3" download>Download</a>
         </div></div>
+      </div></div>
     </section>
   </main>
 
   <footer class="site-footer">
     <span>Editions older than 5 months are removed automatically.</span>
-    <span>Updated 2026-12-17 &middot; Verified web sources only</span>
+    <span>Updated 2026-12-20 &middot; Verified web sources only</span>
   </footer>
 
   
@@ -1017,6 +1062,10 @@ img { display: block; max-width: 100%; }
     document.querySelectorAll('[data-search]').forEach(function (el) {
       var match = !q || el.getAttribute('data-search').indexOf(q) !== -1;
       el.classList.toggle('is-hidden', !match);
+    });
+    document.querySelectorAll('[data-month-group]').forEach(function (grp) {
+      var anyVisible = grp.querySelector('[data-search]:not(.is-hidden)') !== null;
+      grp.classList.toggle('is-hidden', !anyVisible);
     });
   }
 
