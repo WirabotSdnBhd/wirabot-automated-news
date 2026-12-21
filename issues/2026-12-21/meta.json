@@ -1,0 +1,46 @@
+{
+  "date_iso": "2026-12-21",
+  "edition_tag": "FRONTIER INTELLIGENCE EDITION",
+  "issue_date": "Monday, December 21, 2026",
+  "coverage_window": "Dec 17 – Dec 21, 2026",
+  "cover_headline": "Anthropic Blocks Pretraining Research on Next Opus Model, Igniting Backlash",
+  "cover_summary": "On Dec 18, Anthropic co-founder Sam McCandlish said that starting with the next Opus model, Claude will block pretraining research: pretraining data, tokenizers, architectures, optimizers and scaling at every model size. Blocks are…",
+  "editors_note": "Anthropic tightened its grip on frontier research this week: it published Claude-generated biology conjectures with $100 million in grants, then said its next Opus model will block pretraining work. Backlash was immediate, while Mistral, Meta and Google raced to cut model costs.",
+  "highlights": [
+    "Boston Dynamics Atlas Hits 98% Parts Sequencing but Runs 2x Too Slow",
+    "CreateMe Debuts Robot-Made T-Shirts Held Together by Adhesive",
+    "Mistral Ships Mistral 5 Nano and Flash Open-Weight Previews With Nvidia",
+    "Google Launches Gemini Helium at $1.50/$7.50 With 1M-Token Context"
+  ],
+  "kpis": [
+    {
+      "value": "$100M",
+      "label": "Anthropic Grants for Claude Conjectures",
+      "accent": "blue"
+    },
+    {
+      "value": "98%",
+      "label": "Atlas Parts-Sequencing Completion",
+      "accent": "teal"
+    },
+    {
+      "value": "99.7%",
+      "label": "Astra Epstein Shred Reconstruction",
+      "accent": "purple"
+    },
+    {
+      "value": "40.4",
+      "label": "Mistral 5 Flash AA Intelligence Index",
+      "accent": "amber"
+    }
+  ],
+  "hero_image_file": "assets/hero.jpg",
+  "hero_credit_label": "Image via Anthropic",
+  "story_count": 24,
+  "html_file": "index.html",
+  "pdf_file": "robotics_ai_newsletter_2026-12-21.pdf",
+  "pdf_size_bytes": 1780326,
+  "mp3_file": "robotics_ai_podcast_2026-12-21.mp3",
+  "mp3_size_bytes": 6903006,
+  "podcast_status": "ok"
+}
