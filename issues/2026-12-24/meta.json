@@ -1,0 +1,46 @@
+{
+  "date_iso": "2026-12-24",
+  "edition_tag": "FRONTIER INTELLIGENCE EDITION",
+  "issue_date": "Thursday, December 24, 2026",
+  "coverage_window": "Dec 21 – Dec 24, 2026",
+  "cover_headline": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Flat Prices, Sparking a 'DeClaude' Boycott",
+  "cover_summary": "On Dec 21 Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices—$4/$20 and $2/$10 per million tokens—while making Sonnet 5.6 the free-tier default. Opus 5.6 scores 65 on Artificial Analysis's Intelligence Index, adds 3D…",
+  "editors_note": "Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 at flat prices with wider safeguards, sparking a #DeClaude boycott. OpenAI unveiled GPT-Ada via a gated Voyager program spanning chips, physics and robots, while Figure put 400 humanoids to work washing dishes and sharing lessons every five minutes.",
+  "highlights": [
+    "Figure Opens The Loop, a 400-Humanoid Lab That Retrains Every Five Minutes",
+    "Cambridge Study: Brain Adopts a Robotic 'Third Thumb' Almost Instantly",
+    "OpenAI Opens Voyager With GPT-Ada, Claiming Gains in Chips, Science and Robots",
+    "Mistral Launches Discovery to Put Open Frontier AI in Scientists' Hands"
+  ],
+  "kpis": [
+    {
+      "value": "65",
+      "label": "Opus 5.6 AA Intelligence Index",
+      "accent": "blue"
+    },
+    {
+      "value": "$28M",
+      "label": "GPT-Ada GPU Bill Cut From $100M",
+      "accent": "teal"
+    },
+    {
+      "value": "400",
+      "label": "Humanoids Training in Figure's Loop",
+      "accent": "purple"
+    },
+    {
+      "value": "1.54",
+      "label": "Bits/Byte on Hand-Built Model",
+      "accent": "amber"
+    }
+  ],
+  "hero_image_file": "assets/hero.jpg",
+  "hero_credit_label": "Image via Anthropic",
+  "story_count": 24,
+  "html_file": "index.html",
+  "pdf_file": "robotics_ai_newsletter_2026-12-24.pdf",
+  "pdf_size_bytes": 1284587,
+  "mp3_file": "robotics_ai_podcast_2026-12-24.mp3",
+  "mp3_size_bytes": 7097984,
+  "podcast_status": "ok"
+}
