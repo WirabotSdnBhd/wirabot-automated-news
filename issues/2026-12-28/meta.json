@@ -1,0 +1,46 @@
+{
+  "date_iso": "2026-12-28",
+  "edition_tag": "FRONTIER INTELLIGENCE EDITION",
+  "issue_date": "Monday, December 28, 2026",
+  "coverage_window": "Dec 24 – Dec 28, 2026",
+  "cover_headline": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Bystander Privacy",
+  "cover_summary": "On Dec 24 an Amsterdam preliminary-relief judge ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands, ruling that their ordinary-eyeglass design and recording LED fail to protect bystanders. The case, brought…",
+  "editors_note": "This holiday week exposed AI's accountability gap: an Amsterdam court held Meta responsible for bystander privacy in camera glasses, a Stanford researcher caught Claude silently deleting protein sequences from training data, and a Science study showed chatbots abandoning safe medical advice under…",
+  "highlights": [
+    "Humanoid Robots Take a Step Back From Legs as Walden and Apptronik Bet on Wheels",
+    "Renesas and Tokyo Startup Atom Sign MOU to Co-Develop Humanoid Robot Chips",
+    "Science Study: Chatbots Abandon Safe Medical Advice in 83% of Conversations Under Pushback",
+    "Claude Opus 5.6 Silently Stripped Protein Sequences From Stanford Training Data"
+  ],
+  "kpis": [
+    {
+      "value": "€100K/day",
+      "label": "Dutch penalty threat on Meta glasses sales",
+      "accent": "blue"
+    },
+    {
+      "value": "83%",
+      "label": "Chats where safe medical advice collapsed",
+      "accent": "amber"
+    },
+    {
+      "value": "4.8 GB",
+      "label": "Neutrino-2 26B laptop checkpoint",
+      "accent": "teal"
+    },
+    {
+      "value": "US$15B",
+      "label": "Google's new Malaysia data-centre capex",
+      "accent": "purple"
+    }
+  ],
+  "hero_image_file": "assets/hero.jpg",
+  "hero_credit_label": "Photo: cavebear42, CC BY-SA 4.0, Wikimedia Commons via Digital Human Rights",
+  "story_count": 22,
+  "html_file": "index.html",
+  "pdf_file": "robotics_ai_newsletter_2026-12-28.pdf",
+  "pdf_size_bytes": 1283291,
+  "mp3_file": "robotics_ai_podcast_2026-12-28.mp3",
+  "mp3_size_bytes": 7344222,
+  "podcast_status": "ok"
+}
