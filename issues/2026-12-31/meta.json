@@ -1,0 +1,46 @@
+{
+  "date_iso": "2026-12-31",
+  "edition_tag": "FRONTIER INTELLIGENCE EDITION",
+  "issue_date": "Thursday, December 31, 2026",
+  "coverage_window": "Dec 28 – Dec 31, 2026",
+  "cover_headline": "Anthropic Pulls Hidden 'Umber Finch' Scanner From Claude Desktop After Spyware Backlash",
+  "cover_summary": "Anthropic disabled and removed an undisclosed Claude Desktop module, 'Umber Finch', after a developer reverse-engineered the encrypted component and users called it spyware. The module ran remotely triggered device checks on some accounts…",
+  "editors_note": "Trust and security framed 2026's final days: Anthropic pulled its hidden Claude Desktop scanner, Google disclosed stolen Gemini 4 code and Mistral warned Vibe users to rotate credentials. Robbyant raised US$840M, XPeng promised profitable humanoids and AgiBot unveiled NORA.",
+  "highlights": [
+    "XPeng CEO Says Humanoid Robots Could Outprofit Cars Within Four Years",
+    "Anyware Robotics Says Its Deployment Engine Closes the Last 10% to 99.9% Reliability",
+    "Google Says Attacker Copied Gemini 4 Hydrogen and Carbon Code From Test Environment",
+    "Mistral Warns Vibe Users to Rotate Credentials After Sandbox Breach"
+  ],
+  "kpis": [
+    {
+      "value": "153",
+      "label": "System queries run by Umber Finch module",
+      "accent": "blue"
+    },
+    {
+      "value": "<10%",
+      "label": "Claude Desktop accounts included in Anthropic test",
+      "accent": "teal"
+    },
+    {
+      "value": "US$840M",
+      "label": "Robbyant Series A for robot foundation models",
+      "accent": "amber"
+    },
+    {
+      "value": "103 DoF",
+      "label": "AgiBot NORA concept humanoid degrees of freedom",
+      "accent": "purple"
+    }
+  ],
+  "hero_image_file": "assets/hero.jpg",
+  "hero_credit_label": "Photo via Tom's Hardware",
+  "story_count": 23,
+  "html_file": "index.html",
+  "pdf_file": "robotics_ai_newsletter_2026-12-31.pdf",
+  "pdf_size_bytes": 1286881,
+  "mp3_file": "robotics_ai_podcast_2026-12-31.mp3",
+  "mp3_size_bytes": 7151552,
+  "podcast_status": "ok"
+}

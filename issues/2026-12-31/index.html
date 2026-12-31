@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anthropic Pulls Hidden &#x27;Umber Finch&#x27; Scanner From Claude Desktop After Spyware Backlash — Robotics &amp; AI Brief</title>
+  <meta name="description" content="Trust and security framed 2026&#x27;s final days: Anthropic pulled its hidden Claude Desktop scanner, Google disclosed stolen Gemini 4 code and Mistral warned Vibe users to rotate credentials. Robbyant raised US$840M, XPeng promised profitable humanoids and AgiBot unveiled NORA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+:root {
+  --bg: #FAFAF8;
+  --surface: #FFFFFF;
+  --surface-alt: #F3F2EE;
+  --ink: #141413;
+  --ink-2: #3F3D38;
+  --muted: #6F6C64;
+  --border: #E6E3DC;
+  --border-strong: #D3CFC5;
+  --accent: #1D4ED8;
+  --accent-hover: #1E40AF;
+  --accent-soft: #EFF6FF;
+  --teal: #0F766E;
+  --amber: #B45309;
+  --purple: #6D28D9;
+  --dock-bg: #141413;
+  --dock-fg: #FAFAF8;
+  --dock-muted: #A8A59E;
+  --font-serif: "Newsreader", Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius: 14px;
+  --radius-sm: 9px;
+  --shadow-sm: 0 1px 2px rgba(20, 20, 19, 0.04), 0 4px 14px rgba(20, 20, 19, 0.03);
+  --shadow-md: 0 8px 30px rgba(20, 20, 19, 0.07);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  padding-bottom: 24px;
+  overflow-x: clip;
+  transition: padding-bottom 0.2s ease;
+}
+body.has-player-open { padding-bottom: 96px; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+img { display: block; max-width: 100%; }
+
+/* Top Navigation */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(250, 250, 248, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand-link:hover { text-decoration: none; }
+.brand-wordmark {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+}
+.brand-sub {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-2);
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.nav-btn:hover {
+  background: var(--surface-alt);
+  color: var(--ink);
+  text-decoration: none;
+}
+.nav-btn.is-active {
+  background: var(--ink);
+  color: #FFFFFF;
+}
+.nav-btn-outline {
+  border-color: var(--border-strong);
+  background: var(--surface);
+}
+.nav-btn-outline:hover {
+  border-color: var(--ink);
+  background: var(--surface);
+}
+.nav-btn-primary {
+  background: var(--accent);
+  color: #FFFFFF;
+  border-color: var(--accent);
+}
+.nav-btn-primary:hover {
+  background: var(--accent-hover);
+  color: #FFFFFF;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+}
+.btn:active { transform: translateY(1px); }
+.btn:hover { text-decoration: none; }
+.btn-primary { background: var(--ink); color: #FFFFFF; }
+.btn-primary:hover { background: #2B2A27; color: #FFFFFF; }
+.btn-accent { background: var(--accent); color: #FFFFFF; }
+.btn-accent:hover { background: var(--accent-hover); color: #FFFFFF; }
+.btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--border-strong); }
+.btn-ghost:hover { background: var(--surface-alt); border-color: var(--ink); }
+.btn-sm { font-size: 0.8rem; padding: 6px 13px; }
+
+/* Badges & Chips */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid #BFDBFE;
+}
+.pill-dark { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
+.pill-teal { background: #F0FDFA; color: var(--teal); border-color: #99F6E4; }
+.pill-amber { background: #FFFBEB; color: var(--amber); border-color: #FDE68A; }
+.pill-purple { background: #F5F3FF; color: var(--purple); border-color: #DDD6FE; }
+.pill-muted { background: var(--surface-alt); color: var(--ink-2); border-color: var(--border); }
+
+.followup-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FCD34D;
+  vertical-align: middle;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 5px;
+  color: var(--chip-fg, #475569);
+  background: var(--chip-bg, #F8FAFC);
+  border: 1px solid var(--chip-bd, #CBD5E1);
+  text-decoration: none;
+  transition: filter 0.12s ease;
+}
+.chip:hover { filter: brightness(0.96); text-decoration: none; }
+
+/* Docked Persistent Audio Player */
+.player-dock {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  background: var(--dock-bg);
+  color: var(--dock-fg);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.18);
+  transform: translateY(105%);
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.player-dock.is-open { transform: translateY(0); }
+.player-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: grid;
+  grid-template-columns: minmax(180px, 1.3fr) minmax(240px, 2fr) auto;
+  align-items: center;
+  gap: 16px;
+}
+.player-info { min-width: 0; }
+.player-eyebrow {
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #93C5FD;
+}
+.player-title {
+  font-size: 0.86rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--dock-fg);
+}
+.player-center {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.player-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.p-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--dock-fg);
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 4px 7px;
+  border-radius: 6px;
+  transition: background 0.15s ease;
+}
+.p-btn:hover { background: rgba(255, 255, 255, 0.12); }
+.p-play {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  color: var(--dock-bg);
+  padding: 0;
+}
+.p-play:hover { background: #E5E7EB; }
+.player-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.7rem;
+  color: var(--dock-muted);
+  font-variant-numeric: tabular-nums;
+}
+.player-seek {
+  flex: 1;
+  accent-color: #60A5FA;
+  height: 4px;
+  cursor: pointer;
+}
+.player-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.p-rate {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  padding: 3px 9px;
+  font-size: 0.72rem;
+}
+.p-link {
+  color: var(--dock-muted);
+  font-size: 0.76rem;
+  text-decoration: none;
+}
+.p-link:hover { color: #FFFFFF; text-decoration: none; }
+
+/* Footer */
+.site-footer {
+  max-width: 1120px;
+  margin: 56px auto 0;
+  padding: 24px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+@media (max-width: 780px) {
+  .topbar-inner { padding: 8px 14px; height: auto; min-height: 54px; flex-wrap: wrap; gap: 8px 12px; }
+  .brand-wordmark { font-size: 1.08rem; }
+  .brand-sub { display: none; }
+  .nav-links { gap: 4px; }
+  .nav-btn { font-size: 0.78rem; padding: 5px 10px; }
+  .player-inner {
+    grid-template-columns: 1fr auto;
+    gap: 8px 12px;
+    padding: 10px 14px;
+  }
+  .player-center { grid-column: 1 / -1; order: 2; }
+  .player-right { order: 1; }
+  .p-link-issue { display: none; }
+}
+
+.reader {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 36px 24px 0;
+}
+.masthead {
+  text-align: left;
+  padding-bottom: 24px;
+  border-bottom: 2px solid var(--ink);
+}
+.masthead-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-bottom: 14px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.masthead h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.1rem, 4.2vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.editors-note {
+  margin-top: 16px;
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+  max-width: 68ch;
+}
+.toc {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 6px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 24px;
+  scrollbar-width: none;
+}
+.toc::-webkit-scrollbar { display: none; }
+.toc a {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 5px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.toc a:hover { border-color: var(--ink); color: var(--ink); text-decoration: none; }
+
+/* Listen Banner */
+.listen-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: 26px;
+  box-shadow: var(--shadow-sm);
+}
+.listen-copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.listen-copy strong { display: block; font-size: 0.94rem; }
+.listen-copy p { font-size: 0.8rem; color: var(--muted); }
+.listen-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Hero Photo */
+.hero-figure { margin-bottom: 26px; }
+.hero-frame {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #141413;
+  box-shadow: var(--shadow-md);
+  aspect-ratio: 16 / 9;
+  max-height: 520px;
+}
+.hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+.hero-figure figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 16px;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.hero-figure figcaption > span:first-child { flex: 1 1 280px; }
+.hero-credit { color: var(--accent); white-space: nowrap; }
+
+/* KPIs */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.kpi-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--kpi-color, var(--accent));
+  border-radius: 12px;
+  padding: 16px 14px;
+  box-shadow: var(--shadow-sm);
+}
+.kpi-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--kpi-color, var(--ink));
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.kpi-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-top: 6px;
+  line-height: 1.35;
+}
+
+/* Panels & Sections */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  box-shadow: var(--shadow-sm);
+}
+.panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.section-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--muted);
+}
+.tldr-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+.tldr-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+.tldr-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+.tldr-list strong { color: var(--ink); }
+
+.section { margin-top: 44px; scroll-margin-top: 76px; }
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-strong);
+}
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+.section-kicker {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-2);
+}
+
+/* Cover Spotlight */
+.spotlight-card, .demo-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px 30px;
+  box-shadow: var(--shadow-md);
+}
+.demo-card { border-left: 4px solid var(--purple); }
+.story-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 12px;
+}
+.spotlight-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3vw, 2.15rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+}
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 26px;
+}
+.spotlight-block:first-child { grid-column: 1 / -1; }
+.spotlight-block h3 {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.spotlight-block p, .prose p {
+  font-size: 1.02rem;
+  line-height: 1.68;
+  color: var(--ink-2);
+  max-width: 72ch;
+}
+.prose p + p { margin-top: 12px; }
+
+.why-box {
+  margin-top: 16px;
+  background: #F4F7FC;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  padding: 12px 16px;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+.why-box strong { color: var(--ink); }
+.why-purple { background: #F7F5FE; border-left-color: var(--purple); }
+.why-amber { background: #FFFBF0; border-left-color: var(--amber); }
+
+/* Responsive HTML/CSS Bar Chart */
+.chart-card {
+  margin-top: 24px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 22px;
+}
+.chart-head h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+.bar-list { display: grid; gap: 14px; }
+.bar-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.bar-label { font-size: 0.88rem; font-weight: 600; color: var(--ink-2); }
+.bar-val { font-size: 0.95rem; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bar-track {
+  height: 12px;
+  border-radius: 999px;
+  background: #E6E3DC;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  min-width: 4px;
+}
+.chart-foot {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 12px;
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+/* Story Cards */
+.stories-stack { display: grid; gap: 18px; }
+.story-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 26px;
+  box-shadow: var(--shadow-sm);
+}
+.story-card.has-media {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+.story-figure img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 10px;
+  background: var(--surface-alt);
+}
+.story-figure figcaption {
+  margin-top: 7px;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.story-content h3, .demo-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: -0.015em;
+  margin-bottom: 10px;
+}
+
+/* Pull Quote */
+.pull-quote {
+  margin-top: 40px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 30px 32px;
+  text-align: center;
+}
+.pull-quote blockquote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.25rem, 2.2vw, 1.62rem);
+  line-height: 1.42;
+  color: var(--ink);
+  margin: 12px auto 14px;
+  max-width: 56ch;
+}
+.pull-quote figcaption { font-size: 0.85rem; color: var(--muted); }
+
+/* Pulse / University / Worth Reading */
+.pulse-grid, .uni-grid, .worth-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.pulse-card, .uni-card, .worth-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: var(--shadow-sm);
+}
+.pulse-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.pulse-plat {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.pulse-tag {
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: var(--surface-alt);
+  color: var(--ink-2);
+}
+.pulse-card h3, .uni-card h3, .worth-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.28;
+}
+.worth-card h3 a { color: inherit; }
+.pulse-card p, .uni-card p, .worth-card p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+.card-link {
+  margin-top: auto;
+  padding-top: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.platform-note {
+  margin-top: 12px;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+/* Quick Hits */
+.quick-list {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.quick-row {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 14px;
+  align-items: baseline;
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--border);
+}
+.quick-row:last-child { border-bottom: none; }
+.quick-cat {
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.quick-body h3 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 3px;
+}
+.quick-body h3 a { color: inherit; }
+.quick-body p { font-size: 0.88rem; color: var(--ink-2); line-height: 1.5; }
+.quick-src { font-size: 0.8rem; font-weight: 600; }
+
+/* Malaysia Watchlist */
+.watch-panel { border-left: 4px solid var(--amber); }
+.watch-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.watch-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.78rem;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+.watch-chip span {
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  color: var(--muted);
+}
+.status-active { background: #ECFDF5; border-color: #A7F3D0; }
+.status-active span { color: #047857; }
+.watch-note { margin-top: 12px; font-size: 0.88rem; color: var(--ink-2); line-height: 1.55; }
+
+/* Pager */
+.pager {
+  margin-top: 44px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.pager-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+}
+.pager-card:hover { border-color: var(--accent); text-decoration: none; }
+.pager-card strong { font-family: var(--font-serif); font-size: 1.05rem; line-height: 1.3; }
+.pager-next { text-align: right; }
+
+@media (max-width: 820px) {
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .spotlight-grid { grid-template-columns: 1fr; }
+  .story-card.has-media { grid-template-columns: 1fr; gap: 14px; }
+  .pulse-grid, .uni-grid, .worth-grid { grid-template-columns: 1fr; }
+  .pager { grid-template-columns: 1fr; }
+  .pager-next { text-align: left; }
+}
+@media (max-width: 600px) {
+  .reader { padding: 22px 14px 0; }
+  .spotlight-card, .demo-card, .story-card, .panel { padding: 18px 16px; }
+  .quick-row { grid-template-columns: 1fr; gap: 4px; padding: 13px 16px; }
+  .nav-pdf-label { display: none; }
+}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-link" href="../../">
+        <span class="brand-wordmark">&larr; Robotics &amp; AI Brief</span>
+        <span class="brand-sub">Thursday, December 31, 2026</span>
+      </a>
+      <nav class="nav-links" aria-label="Edition actions">
+        <button class="nav-btn nav-btn-primary" type="button" data-play-src="robotics_ai_podcast_2026-12-31.mp3" data-play-title="Anthropic Pulls Hidden &#x27;Umber Finch&#x27; Scanner From Claude Desktop After Spyware Backlash" data-play-eyebrow="Podcast · Thursday, December 31, 2026" data-default-label="Listen"><svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5l9.5 5.5L4 13.5V2.5z"/></svg><span class="play-label">Listen</span></button>
+        <a class="nav-btn nav-btn-outline" href="robotics_ai_newsletter_2026-12-31.pdf">PDF<span class="nav-pdf-label"> (1.2 MB)</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="reader">
+    <header class="masthead">
+      <div class="masthead-meta">
+        <span class="pill">FRONTIER INTELLIGENCE EDITION</span>
+        <time datetime="2026-12-31">Thursday, December 31, 2026</time>
+        <span>&middot; Coverage: Dec 28 – Dec 31, 2026</span>
+      </div>
+      <h1>Robotics &amp; AI Brief</h1>
+      <p class="editors-note">Trust and security framed 2026&#x27;s final days: Anthropic pulled its hidden Claude Desktop scanner, Google disclosed stolen Gemini 4 code and Mistral warned Vibe users to rotate credentials. Robbyant raised US$840M, XPeng promised profitable humanoids and AgiBot unveiled NORA.</p>
+    </header>
+
+    <nav class="toc" aria-label="Jump to section"><a href="#highlights">Snapshot</a><a href="#cover">Cover</a><a href="#robotics">Robotics</a><a href="#ai">Frontier AI</a><a href="#demo">Demo</a><a href="#community">Pulse</a><a href="#quick">Quick Hits</a><a href="#malaysia">Malaysia</a></nav>
+
+    
+      <div class="listen-banner">
+        <div class="listen-copy">
+          <span class="pill pill-dark">Audio Briefing</span>
+          <div>
+            <strong>Wirabot&#x27;s Automated Bi-weekly AI and Robotics Update</strong>
+            <p>Three-voice briefing for Thursday, December 31, 2026 &middot; MP3 (6.8 MB)</p>
+          </div>
+        </div>
+        <div class="listen-actions">
+          <button class="btn btn-accent btn-sm" type="button"
+            data-play-src="robotics_ai_podcast_2026-12-31.mp3"
+            data-play-title="Anthropic Pulls Hidden &#x27;Umber Finch&#x27; Scanner From Claude Desktop After Spyware Backlash"
+            data-play-eyebrow="Podcast · Thursday, December 31, 2026"
+            data-default-label="Play Episode">
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5l9.5 5.5L4 13.5V2.5z"/></svg>
+            <span class="play-label">Play Episode</span>
+          </button>
+          <a class="btn btn-ghost btn-sm" href="robotics_ai_podcast_2026-12-31.mp3" download>Download</a>
+        </div>
+      </div>
+    
+      <figure class="hero-figure">
+        <div class="hero-frame">
+          <img src="assets/hero.jpg" alt="A laptop displays Claude&#x27;s logo; Anthropic says its undisclosed &#x27;Umber Finch&#x27; device check ran on under 10% of personal Claude Desktop accounts from Dec 15 to 27." />
+        </div>
+        <figcaption>
+          <span>A laptop displays Claude&#x27;s logo; Anthropic says its undisclosed &#x27;Umber Finch&#x27; device check ran on under 10% of personal Claude Desktop accounts from Dec 15 to 27.</span>
+          <a class="hero-credit" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse" target="_blank" rel="noopener noreferrer">Photo via Tom&#x27;s Hardware</a>
+        </figcaption>
+      </figure>
+    <div class="kpi-grid"><div class="kpi-card" style="--kpi-color:#1D4ED8"><div class="kpi-value">153</div><div class="kpi-label">System queries run by Umber Finch module</div></div><div class="kpi-card" style="--kpi-color:#0F766E"><div class="kpi-value">&lt;10%</div><div class="kpi-label">Claude Desktop accounts included in Anthropic test</div></div><div class="kpi-card" style="--kpi-color:#B45309"><div class="kpi-value">US$840M</div><div class="kpi-label">Robbyant Series A for robot foundation models</div></div><div class="kpi-card" style="--kpi-color:#6D28D9"><div class="kpi-value">103 DoF</div><div class="kpi-label">AgiBot NORA concept humanoid degrees of freedom</div></div></div>
+    
+    <section id="highlights" class="panel tldr-panel">
+      <div class="panel-head">
+        <span class="section-eyebrow">Executive TL;DR Snapshot</span>
+        <span class="meta-text">Dec 28 – Dec 31, 2026</span>
+      </div>
+      <ul class="tldr-list"><li><strong>Anthropic Pulls Umber Finch Scanner:</strong> Claude Desktop test ran Dec 15–27 on under 10% of personal accounts; Anthropic is deleting data and removed code in v20.3155.2 after a 3,087-point HN backlash.</li><li><strong>Google Confirms Gemini 4 Code Theft:</strong> Attacker used an employee credential Dec 24–25 to copy Gemini 4 Hydrogen and Carbon code from a cloud test environment; Google denies customer or training data access.</li><li><strong>Robbyant Raises RMB 6 Billion:</strong> Ant Group-founded embodied-AI company closes a US$840 million Series A from over 20 investors at a reported &gt;RMB 20 billion valuation to build robot foundation models.</li><li><strong>Mistral Discloses Vibe Sandbox Breach:</strong> Attackers accessed limited Vibe sandboxes created Nov 3–4; Mistral told customers Dec 24 to rotate credentials after source code and session data may have been copied.</li><li><strong>XPeng Bets on Humanoid Profits:</strong> CEO He Xiaopeng says robots could out-earn cars within three to four years as IRON mass production starts in January 2027.</li><li><strong>MiniCPM-o 5.5 Weights Ship:</strong> OpenBMB publishes Apache-2.0 weights for a 35B-A3B full-duplex omni-modal agent with a 7.58 GiB memory footprint.</li></ul>
+    </section>
+    
+    <section id="cover" class="section">
+      <div class="section-header">
+        <span class="pill pill-dark">Cover Spotlight</span>
+        <span class="section-kicker">AI PRIVACY, SECURITY &amp; PLATFORM TRUST</span>
+      </div>
+      <article class="spotlight-card">
+        <div class="story-meta-row">
+          <div class="chip-row"><a class="chip" style="--chip-fg:#0F766E;--chip-bg:#F0FDFA;--chip-bd:#99F6E4" href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer">Anthropic Support</a><a class="chip" style="--chip-fg:#1D4ED8;--chip-bg:#EFF6FF;--chip-bd:#BFDBFE" href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" target="_blank" rel="noopener noreferrer">The Verge</a><a class="chip" style="--chip-fg:#B45309;--chip-bg:#FFFBEB;--chip-bd:#FDE68A" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse" target="_blank" rel="noopener noreferrer">Tom&#x27;s Hardware</a><a class="chip" style="--chip-fg:#6D28D9;--chip-bg:#F5F3FF;--chip-bd:#DDD6FE" href="https://news.ycombinator.com/item?id=51080837" target="_blank" rel="noopener noreferrer">HN: 3,087+ pts</a></div>
+          <time class="meta-text">Dec 29, 2026</time>
+        </div>
+        <h2 class="spotlight-title">Anthropic Pulls Hidden &#x27;Umber Finch&#x27; Scanner From Claude Desktop After Spyware Backlash </h2>
+        <div class="spotlight-grid"><div class="spotlight-block"><h3>The Story</h3><p>Anthropic disabled and removed an undisclosed Claude Desktop module, &#x27;Umber Finch&#x27;, after a developer reverse-engineered the encrypted component and users called it spyware. The module ran remotely triggered device checks on some accounts; Anthropic says it was a fraud-prevention test aimed at account farms and resellers, not chats, and that collected data is being deleted.</p></div><div class="spotlight-block"><h3>Under the Hood</h3><p>LiteLoaderCC found 153 native queries producing 136 data fields: hardware IDs, TPM keys, antivirus, disk encryption, proxies, open ports and keyboard/mouse activity counts. Anthropic says the Dec 15–27 test hit under 10% of Free, Pro, Max and Ultra accounts, skipped Team and Enterprise, and is deleted; version 20.3155.2 removes the code.</p></div><div class="spotlight-block"><h3>The Ripples &amp; Market Reaction</h3><p>Anthropic staffer Addy Osmani apologised for weak transparency as the Hacker News thread drew 3,087 points. Reddit users now scrutinise &#x27;Glistening Summit&#x27; and Sift, separate anti-fraud checks whose scope Anthropic has not detailed.</p></div></div>
+        <div class="why-box"><strong>Why it matters:</strong> Trust in AI agents depends on disclosed, auditable client code—hidden remote-enabled scanners can breach user consent even when the stated goal is fraud prevention.</div>
+        
+      </article>
+    </section>
+    
+    <section id="robotics" class="section">
+      <div class="section-header">
+        <span class="pill pill-teal">Robotics</span>
+        <h2 class="section-title">Global Robotics</h2>
+      </div>
+      <div class="stories-stack">
+        <article class="story-card has-media">
+          <figure class="story-figure"><img src="assets/robotics_stories_0.jpg" alt="XPeng CEO He Xiaopeng with the company&#x27;s IRON humanoid, which is slated to enter mass production in January 2027." loading="lazy" /><figcaption>XPeng CEO He Xiaopeng with the company&#x27;s IRON humanoid, which is slated to enter mass production in January 2027. <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener noreferrer">Photo via TechCrunch / XPeng</a></figcaption></figure>
+          <div class="story-content">
+            <div class="story-meta-row">
+              <div class="chip-row"><a class="chip" style="--chip-fg:#0F766E;--chip-bg:#F0FDFA;--chip-bd:#99F6E4" href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a class="chip" style="--chip-fg:#1D4ED8;--chip-bg:#EFF6FF;--chip-bd:#BFDBFE" href="https://www.xpeng.com/technology/ai_robot_iron" target="_blank" rel="noopener noreferrer">XPeng: IRON</a></div>
+              <time class="meta-text">Dec 30, 2026</time>
+            </div>
+            <h3>XPeng CEO Says Humanoid Robots Could Outprofit Cars Within Four Years </h3>
+            <div class="prose"><p>In an exclusive TechCrunch interview, XPeng founder He Xiaopeng said humanoid robots should generate more profit than the company&#x27;s car business within three to four years, calling robotics its third growth driver. XPeng plans to start IRON mass production in January 2027, then target business customers before consumers; He says 75% of automotive technologies transfer.</p></div>
+            <div class="why-box"><strong>Why it matters:</strong> Automakers&#x27; autonomy and manufacturing stacks could make them the first scaled, low-cost humanoid suppliers—if factory economics hold.</div>
+          </div>
+        </article>
+        <article class="story-card has-media">
+          <figure class="story-figure"><img src="assets/robotics_stories_1.jpg" alt="Anyware Robotics&#x27; Pixmo mobile manipulator unloads floor-loaded containers and builds pallets at customer warehouses." loading="lazy" /><figcaption>Anyware Robotics&#x27; Pixmo mobile manipulator unloads floor-loaded containers and builds pallets at customer warehouses. <a href="https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/" target="_blank" rel="noopener noreferrer">Photo via The Robot Report / Anyware Robotics</a></figcaption></figure>
+          <div class="story-content">
+            <div class="story-meta-row">
+              <div class="chip-row"><a class="chip" style="--chip-fg:#0F766E;--chip-bg:#F0FDFA;--chip-bd:#99F6E4" href="https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/" target="_blank" rel="noopener noreferrer">The Robot Report</a></div>
+              <time class="meta-text">Dec 30, 2026</time>
+            </div>
+            <h3>Anyware Robotics Says Its Deployment Engine Closes the Last 10% to 99.9% Reliability </h3>
+            <div class="prose"><p>Fremont-based Anyware Robotics has deployed its Pixmo mobile manipulators across five applications in automotive, retail and logistics, moving 32 million pounds of material in 2026 while bookings and revenue grew tenfold. CEO Thomas Tang says proprietary Instinct memory layers consistency atop foundation models, logging 170,000 scenarios and cutting human interventions tenfold.</p></div>
+            <div class="why-box"><strong>Why it matters:</strong> Proving 99.9% uptime without teleoperators, not demo intelligence, is what turns physical AI into paid industrial labor.</div>
+          </div>
+        </article>
+        <article class="story-card has-media">
+          <figure class="story-figure"><img src="assets/robotics_stories_2.jpg" alt="A RobbyAnt humanoid robot demonstrates fetching medicine in a simulated pharmacy at the 2026 World Robot Conference in Beijing." loading="lazy" /><figcaption>A RobbyAnt humanoid robot demonstrates fetching medicine in a simulated pharmacy at the 2026 World Robot Conference in Beijing. <a href="https://www.thestar.com.my/tech/tech-news/2026/12/29/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round" target="_blank" rel="noopener noreferrer">Photo: Tingshu Wang / Reuters via The Star</a></figcaption></figure>
+          <div class="story-content">
+            <div class="story-meta-row">
+              <div class="chip-row"><a class="chip" style="--chip-fg:#1D4ED8;--chip-bg:#EFF6FF;--chip-bd:#BFDBFE" href="https://www.thestar.com.my/tech/tech-news/2026/12/29/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round" target="_blank" rel="noopener noreferrer">Reuters via The Star</a><a class="chip" style="--chip-fg:#0F766E;--chip-bg:#F0FDFA;--chip-bd:#99F6E4" href="https://thenextweb.com/news/robbyant-funding-6-billion-yuan-ant-group-robot-ai" target="_blank" rel="noopener noreferrer">The Next Web</a></div>
+              <time class="meta-text">Dec 29, 2026</time>
+            </div>
+            <h3>Ant Group&#x27;s Robbyant Raises RMB 6 Billion Series A for Robot Foundation Models </h3>
+            <div class="prose"><p>Ant Group-founded Robbyant closed a RMB 6 billion (US$840 million) Series A from more than 20 investors, with Reuters sources valuing it above RMB 20 billion (about US$3 billion). The Shanghai company, founded in December 2024, will fund embodied-native foundation models and commercial deployment of its LingBot robot-brain stack.</p></div>
+            <div class="why-box"><strong>Why it matters:</strong> Investors are still paying premium prices for horizontal robot intelligence even as China&#x27;s humanoid shakeout deepens.</div>
+          </div>
+        </article>
+        <article class="story-card has-media">
+          <figure class="story-figure"><img src="assets/robotics_stories_3.jpg" alt="AgiBot&#x27;s NORA concept humanoid, pitched as the world&#x27;s first &#x27;embodied AI idol&#x27; for live entertainment and retail." loading="lazy" /><figcaption>AgiBot&#x27;s NORA concept humanoid, pitched as the world&#x27;s first &#x27;embodied AI idol&#x27; for live entertainment and retail. <a href="https://www.ubergizmo.com/2026/12/agibot-nora" target="_blank" rel="noopener noreferrer">Image via AGIBOT / Ubergizmo</a></figcaption></figure>
+          <div class="story-content">
+            <div class="story-meta-row">
+              <div class="chip-row"><a class="chip" style="--chip-fg:#B45309;--chip-bg:#FFFBEB;--chip-bd:#FDE68A" href="https://www.ubergizmo.com/2026/12/agibot-nora" target="_blank" rel="noopener noreferrer">Ubergizmo</a><a class="chip" style="--chip-fg:#1D4ED8;--chip-bg:#EFF6FF;--chip-bd:#BFDBFE" href="https://www.unite.ai/agibot-unveils-nora-humanoid-concept-for-entertainment-and-retail" target="_blank" rel="noopener noreferrer">Unite.AI</a></div>
+              <time class="meta-text">Dec 29, 2026</time>
+            </div>
+            <h3>AgiBot Unveils NORA, a 103-Joint &#x27;Embodied AI Idol&#x27; Aimed at Entertainment </h3>
+            <div class="prose"><p>AgiBot unveiled NORA in Zhuhai, a 174 cm, 49 kg concept humanoid with up to 103 degrees of freedom, including 29 in its face for more than 30 microexpressions. Built for stages, theme parks and stores, NORA uses the WITA-Omni multimodal model and is slated for a commercial version in 2027; pricing was not disclosed.</p></div>
+            <div class="why-box"><strong>Why it matters:</strong> Entertainment and retail could give humanoids a paying niche—and a public testbed—while factory autonomy remains unproven.</div>
+          </div>
+        </article></div>
+    </section>
+    
+    <section id="ai" class="section">
+      <div class="section-header">
+        <span class="pill ">AI</span>
+        <h2 class="section-title">Frontier AI</h2>
+      </div>
+      <div class="stories-stack">
+        <article class="story-card">
+          
+          <div class="story-content">
+            <div class="story-meta-row">
+              <div class="chip-row"><a class="chip" style="--chip-fg:#1D4ED8;--chip-bg:#EFF6FF;--chip-bd:#BFDBFE" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">Google Security Blog</a><a class="chip" style="--chip-fg:#0F766E;--chip-bg:#F0FDFA;--chip-bd:#99F6E4" href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/" target="_blank" rel="noopener noreferrer">BleepingComputer</a><a class="chip" style="--chip-fg:#B45309;--chip-bg:#FFFBEB;--chip-bd:#FDE68A" href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm" target="_blank" rel="noopener noreferrer">SEC Form 8-K</a></div>
+              <time class="meta-text">Dec 29, 2026</time>
+            </div>
+            <h3>Google Says Attacker Copied Gemini 4 Hydrogen and Carbon Code From Test Environment </h3>
+            <div class="prose"><p>Alphabet disclosed in an SEC 8-K that an attacker exploited an employee-credential vulnerability on Dec 24–25 to copy code from two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon, stored in a standalone cloud testing environment. Google says it blocked access, found no model tampering or customer/training data exposure, and is assisting law enforcement.</p></div>
+            <div class="why-box"><strong>Why it matters:</strong> Frontier labs&#x27; source code is now a prime cyber target, even when customer data and model weights stay untouched.</div>
+          </div>
+        </article>
+        <article class="story-card">
+          
+          <div class="story-content">
+            <div class="story-meta-row">
+              <div class="chip-row"><a class="chip" style="--chip-fg:#0F766E;--chip-bg:#F0FDFA;--chip-bd:#99F6E4" href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/" target="_blank" rel="noopener noreferrer">BleepingComputer</a></div>
+              <time class="meta-text">Dec 28, 2026</time>
+            </div>
+            <h3>Mistral Warns Vibe Users to Rotate Credentials After Sandbox Breach </h3>
+            <div class="prose"><p>Mistral AI told affected customers on Dec 24 that an unidentified third party accessed a limited number of Vibe sandboxes created on Nov 3–4, and urged them to rotate any secrets stored there. The company says copied data may include GitHub source code, uploaded files and Vibe session history; access was contained within hours and the sandboxes decommissioned.</p></div>
+            <div class="why-box"><strong>Why it matters:</strong> AI coding sandboxes hold live credentials and proprietary code, making them high-value targets even during short-lived sessions.</div>
+          </div>
+        </article>
+        <article class="story-card has-media">
+          <figure class="story-figure"><img src="assets/ai_stories_2.jpg" alt="A PlayStation 5 console and DualSense controllers; Sony&#x27;s updated privacy policy took effect Sept 29 but users were emailed only in December." loading="lazy" /><figcaption>A PlayStation 5 console and DualSense controllers; Sony&#x27;s updated privacy policy took effect Sept 29 but users were emailed only in December. <a href="https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training" target="_blank" rel="noopener noreferrer">Illustration: Alex Castro / The Verge</a></figcaption></figure>
+          <div class="story-content">
+            <div class="story-meta-row">
+              <div class="chip-row"><a class="chip" style="--chip-fg:#1D4ED8;--chip-bg:#EFF6FF;--chip-bd:#BFDBFE" href="https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training" target="_blank" rel="noopener noreferrer">The Verge</a><a class="chip" style="--chip-fg:#B45309;--chip-bg:#FFFBEB;--chip-bd:#FDE68A" href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html" target="_blank" rel="noopener noreferrer">Notebookcheck</a></div>
+              <time class="meta-text">Dec 29, 2026</time>
+            </div>
+            <h3>Sony&#x27;s PlayStation Privacy Policy Allows AI Training on Player Data With No Opt-Out </h3>
+            <div class="prose"><p>PlayStation owners received emails this week about a privacy policy effective Sept 29, 2026, that lets Sony use personal information to develop and train &#x27;artificial intelligence and machine learning models&#x27;. Archival snapshots show the AI clause appeared in September; Sony offers no clear AI-training opt-out, and continued use counts as acceptance.</p></div>
+            <div class="why-box"><strong>Why it matters:</strong> Consumer platforms are quietly converting gameplay, chat and account data into AI training fuel without meaningful consent controls.</div>
+          </div>
+        </article>
+        <article class="story-card has-media">
+          <figure class="story-figure"><img src="assets/ai_stories_3.jpg" alt="Alexandr Wang, Meta&#x27;s chief AI officer, at a public event; leaked remarks to founders contrasted with Meta&#x27;s optimistic AI messaging." loading="lazy" /><figcaption>Alexandr Wang, Meta&#x27;s chief AI officer, at a public event; leaked remarks to founders contrasted with Meta&#x27;s optimistic AI messaging. <a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/" target="_blank" rel="noopener noreferrer">Photo: Ludovic Marin / AFP / Getty Images via TechCrunch</a></figcaption></figure>
+          <div class="story-content">
+            <div class="story-meta-row">
+              <div class="chip-row"><a class="chip" style="--chip-fg:#1D4ED8;--chip-bg:#EFF6FF;--chip-bd:#BFDBFE" href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/" target="_blank" rel="noopener noreferrer">TechCrunch</a><a class="chip" style="--chip-fg:#475569;--chip-bg:#F8FAFC;--chip-bd:#CBD5E1" href="https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html" target="_blank" rel="noopener noreferrer">The New York Times</a></div>
+              <time class="meta-text">Dec 29, 2026</time>
+            </div>
+            <h3>Leaked Audio: Meta AI Chief Called Humans &#x27;Stupid&#x27; and Predicted a Post-Work Society </h3>
+            <div class="prose"><p>The New York Times obtained audio of a summer talk by Meta chief AI officer Alexandr Wang in which he called humans &#x27;stupid&#x27;, predicted AI would hollow out the economy and suggested governments would redistribute AI wealth &#x27;like Norway&#x27;. Wang apologised for his language but said excerpts were out of context; Greenoaks&#x27; Neil Mehta said he prompted provocative scenarios.</p></div>
+            <div class="why-box"><strong>Why it matters:</strong> Private remarks from AI leadership reveal how starkly insider expectations diverge from public promises about jobs and human agency.</div>
+          </div>
+        </article></div>
+    </section>
+    
+    <figure class="pull-quote">
+      <span class="section-eyebrow">PLATFORM TRUST &amp; TRANSPARENCY</span>
+      <blockquote>&ldquo;Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. ... this code was broader than the test required, and could have allowed for access to data that we did not collect.&rdquo;</blockquote>
+      <figcaption>&mdash; Anthropic, updated Claude Support article (Dec 29, 2026) &middot; <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer">Anthropic Support</a></figcaption>
+    </figure>
+    
+    <section id="demo" class="section">
+      <div class="section-header">
+        <span class="pill pill-purple">OPEN-SOURCE RELEASE</span>
+        <span class="section-kicker">FULL-DUPLEX ON-DEVICE OMNI-MODAL AGENTS</span>
+      </div>
+      <article class="demo-card">
+        <div class="story-meta-row">
+          <div class="chip-row"><a class="chip" style="--chip-fg:#0F766E;--chip-bg:#F0FDFA;--chip-bd:#99F6E4" href="https://huggingface.co/openbmb/MiniCPM-o-5_5" target="_blank" rel="noopener noreferrer">Hugging Face: MiniCPM-o 5.5</a><a class="chip" style="--chip-fg:#1D4ED8;--chip-bg:#EFF6FF;--chip-bd:#BFDBFE" href="https://github.com/OpenBMB/MiniCPM-o" target="_blank" rel="noopener noreferrer">GitHub: OpenBMB/MiniCPM-o</a></div>
+          <time class="meta-text">Dec 28, 2026</time>
+        </div>
+        <h3>OpenBMB Releases MiniCPM-o 5.5 Weights: A 35B-A3B Full-Duplex Omni Agent </h3>
+        <div class="prose"><p>OpenBMB and ModelBest published Apache-2.0 weights for MiniCPM-o 5.5, a 35B-A3B mixture-of-experts model pitched as a native full-duplex, omni-modal agent that watches video, listens, speaks and calls tools during one live stream. The card claims 76.6 on Omni-StreamingEval and 86.4 on FDB v1.5 among sub-100B models, with memory cut 82% to 7.58 GiB and P95 decision latency of 0.88s on devices including an M4 iPad.</p></div>
+        <div class="why-box why-purple"><strong>Why it matters:</strong> Open, on-device full-duplex perception-and-action narrows the gap between cloud voice agents and local robot or desktop assistants.</div>
+      </article>
+    </section>
+    
+    <section id="community" class="section">
+      <div class="section-header">
+        <span class="pill pill-muted">Community Pulse</span>
+        <h2 class="section-title">What Engineers Are Saying</h2>
+      </div>
+      <div class="pulse-grid">
+        <article class="pulse-card">
+          <div class="pulse-top">
+            <span class="pulse-plat">HACKER NEWS</span>
+            <span class="pulse-tag">3,087 PTS</span>
+            <span class="meta-text">Dec 28–29</span>
+          </div>
+          <h3>&#x27;Trojan&#x27; Thread Explodes Over Umber Finch</h3>
+          <p>The top thread drew 3,087 points and 813 comments as engineers condemned shipping an encrypted, remote-unlocked module; even commenters who doubted the &#x27;trojan&#x27; label called the design indefensible.</p>
+          <a class="card-link" href="https://news.ycombinator.com/item?id=51080837" target="_blank" rel="noopener noreferrer">HN Thread &rarr;</a>
+        </article>
+        <article class="pulse-card">
+          <div class="pulse-top">
+            <span class="pulse-plat">HACKER NEWS</span>
+            <span class="pulse-tag">1,124 PTS</span>
+            <span class="meta-text">Dec 29</span>
+          </div>
+          <h3>Fraud Test Removal Draws 781 Comments</h3>
+          <p>Commenters dissected Anthropic&#x27;s claim that the check &#x27;didn&#x27;t read your chats&#x27;, noting the code could access broader data and questioning why fraud checks need client-side system scanning instead of server-side signals.</p>
+          <a class="card-link" href="https://news.ycombinator.com/item?id=51097445" target="_blank" rel="noopener noreferrer">HN Thread &rarr;</a>
+        </article>
+        <article class="pulse-card">
+          <div class="pulse-top">
+            <span class="pulse-plat">GITHUB / HACKER NEWS</span>
+            <span class="pulse-tag">1,150 PTS</span>
+            <span class="meta-text">Dec 29</span>
+          </div>
+          <h3>Open-Source Script Audits Local Traces</h3>
+          <p>A community script reads Claude Desktop records and logs for Umber Finch and Glistening Summit traces, reporting whether the module started, activated or sent a report; its author warns missing files prove nothing.</p>
+          <a class="card-link" href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener noreferrer">GitHub: Umber-Finch-check &rarr;</a>
+        </article>
+        <article class="pulse-card">
+          <div class="pulse-top">
+            <span class="pulse-plat">X / INDUSTRY</span>
+            <span class="pulse-tag">PRIVACY DEBATE</span>
+            <span class="meta-text">Dec 28–29</span>
+          </div>
+          <h3>Is Umber Finch a Keylogger or Spyware?</h3>
+          <p>Security researchers found no keystroke logging or kernel driver; it counted keyboard and mouse actions and scanned system settings. Critics still call the undisclosed, remote-enabled module spyware—a real privacy breach, but the keylogger framing overreaches.</p>
+          <a class="card-link" href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/" target="_blank" rel="noopener noreferrer">BleepingComputer &rarr;</a>
+        </article>
+        <article class="pulse-card">
+          <div class="pulse-top">
+            <span class="pulse-plat">REDDIT • R/CLAUDEAI</span>
+            <span class="pulse-tag">179 HN PTS</span>
+            <span class="meta-text">Dec 30</span>
+          </div>
+          <h3>What Is &#x27;Glistening Summit&#x27;?</h3>
+          <p>A Reddit thread asks whether a second Claude check, Glistening Summit, is also fingerprinting; an open-source checker found local storage traces and LiteLoaderCC calls it anti-fraud. Anthropic has not detailed its scope—early debate, not proven spyware.</p>
+          <a class="card-link" href="https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/" target="_blank" rel="noopener noreferrer">r/ClaudeAI &rarr;</a>
+        </article>
+        <article class="pulse-card">
+          <div class="pulse-top">
+            <span class="pulse-plat">HACKER NEWS</span>
+            <span class="pulse-tag">2,068 PTS</span>
+            <span class="meta-text">Dec 28–29</span>
+          </div>
+          <h3>Researchers&#x27; Data Theft Claims Go Viral</h3>
+          <p>A 2,068-point thread amplified allegations that Anthropic used researchers&#x27; work and banned accounts; the claims remain unverified and disputed, with no primary evidence shown. Treat as unconfirmed community chatter.</p>
+          <a class="card-link" href="https://news.ycombinator.com/item?id=51086611" target="_blank" rel="noopener noreferrer">HN Thread &rarr;</a>
+        </article>
+        <article class="pulse-card">
+          <div class="pulse-top">
+            <span class="pulse-plat">HACKER NEWS</span>
+            <span class="pulse-tag">721 PTS</span>
+            <span class="meta-text">Dec 29</span>
+          </div>
+          <h3>PlayStation AI-Training Clause Sparks Backlash</h3>
+          <p>Commenters criticised Sony&#x27;s quiet September policy change and lack of an AI-training opt-out, comparing it with backlash over Meta&#x27;s smart glasses and Claude Desktop&#x27;s undisclosed checks.</p>
+          <a class="card-link" href="https://news.ycombinator.com/item?id=51102198" target="_blank" rel="noopener noreferrer">HN Thread &rarr;</a>
+        </article>
+        <article class="pulse-card">
+          <div class="pulse-top">
+            <span class="pulse-plat">ROS DISCOURSE</span>
+            <span class="pulse-tag">OPEN SOURCE</span>
+            <span class="meta-text">Dec 31</span>
+          </div>
+          <h3>ros_trace Captures ROS 2 Runs as MCAP</h3>
+          <p>A new single-machine developer tool wraps rosbag2 to record selected ROS 2 topics as MCAP with a reproducible run manifest, replay and compare runs, and open recordings in the Rerun viewer.</p>
+          <a class="card-link" href="https://discourse.openrobotics.org/t/ros-trace-package/61643" target="_blank" rel="noopener noreferrer">ROS Discourse &rarr;</a>
+        </article></div>
+      <p class="platform-note">Transparency note: Reddit direct search was rate-limited again this run; Reddit activity was drawn from Google News site:reddit.com feeds and HN-linked threads, while ROS Discourse, Hugging Face, Hacker News and HF Daily Papers were fetched directly.</p>
+    </section>
+    
+    <section class="section">
+      <div class="section-header">
+        <span class="pill pill-muted">Deep Dives</span>
+        <h2 class="section-title">Worth Reading</h2>
+      </div>
+      <div class="worth-grid">
+        <article class="worth-card">
+          <span class="section-eyebrow">TechCrunch</span>
+          <h3><a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/" target="_blank" rel="noopener noreferrer">AI will get cheaper to use, and pricier to build, in 2027</a></h3>
+          <p>Investors expect cheaper tokens and open-weight competition to pressure frontier pricing while GPU, power and debt costs squeeze neoclouds; token use rose 89% since summer with flat spending.</p>
+        </article>
+        <article class="worth-card">
+          <span class="section-eyebrow">The Robot Report</span>
+          <h3><a href="https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/" target="_blank" rel="noopener noreferrer">10 robotics funding deals worth more than $1B in 2026</a></h3>
+          <p>Robotics venture funding nearly tripled past $60 billion in 2026, with 84% of the $50 billion invested through September going to rounds of $250 million or more; Waymo&#x27;s $16B led ten megadeals.</p>
+        </article>
+        <article class="worth-card">
+          <span class="section-eyebrow">Jonathan L. Huang</span>
+          <h3><a href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noopener noreferrer">How LLMs work, an intuitive and visual guide</a></h3>
+          <p>An interactive visual walkthrough of tokenization, embeddings, attention and logits explains how transformer models predict the next token, and why hallucinations and token counting follow from the architecture.</p>
+        </article></div>
+    </section>
+    
+    <section id="quick" class="section">
+      <div class="section-header">
+        <span class="pill pill-muted">Briefs</span>
+        <h2 class="section-title">Quick Hits</h2>
+      </div>
+      <div class="quick-list">
+        <article class="quick-row">
+          <span class="quick-cat">RESEARCH</span>
+          <div class="quick-body">
+            <h3><a href="https://arxiv.org/abs/2612.44245" target="_blank" rel="noopener noreferrer">When Agents Can Rewrite Model Weights</a></h3>
+            <p>On Qwen3.5, four coding agents fixed rules and training failures across 48 weight-editing sessions but showed limited new reasoning; one output-row edit curbed repetition while keeping 96.6% of new correct answers. <a class="quick-src" href="https://arxiv.org/abs/2612.44245" target="_blank" rel="noopener noreferrer">[arXiv 2612.44245]</a></p>
+          </div>
+        </article>
+        <article class="quick-row">
+          <span class="quick-cat">RESEARCH</span>
+          <div class="quick-body">
+            <h3><a href="https://arxiv.org/abs/2612.44721" target="_blank" rel="noopener noreferrer">LLaDA3.0-Live Pushes Open Full-Duplex Speech With Agent Delegation</a></h3>
+            <p>An open-source speech-to-speech model couples a 7.9B MoE Thinker (1.3B active) with a streaming Talker, claiming ~10ms first-frame latency, 94.3 on Artificial Analysis conversational dynamics and 53 on Full-Duplex-Bench v3. <a class="quick-src" href="https://arxiv.org/abs/2612.44721" target="_blank" rel="noopener noreferrer">[arXiv 2612.44721]</a></p>
+          </div>
+        </article>
+        <article class="quick-row">
+          <span class="quick-cat">SAFETY</span>
+          <div class="quick-body">
+            <h3><a href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/" target="_blank" rel="noopener noreferrer">Perplexity Pacing Plan Has Blind Spots</a></h3>
+            <p>OpenAI chief scientist Jakub Pachocki wants shared perplexity limits to pace frontier AI, but METR finds GPT-4o and o1 share a pretraining score despite very different reasoning; post-training remains uncaptured. <a class="quick-src" href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/" target="_blank" rel="noopener noreferrer">[TechCrunch]</a></p>
+          </div>
+        </article>
+        <article class="quick-row">
+          <span class="quick-cat">SECURITY</span>
+          <div class="quick-body">
+            <h3><a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" target="_blank" rel="noopener noreferrer">AI-Assisted Attacks Keep Asia-Pacific on High Alert</a></h3>
+            <p>A suspected AI-assisted attack on China&#x27;s payment sector and a string of data breaches across Asia put the region on high alert as 2026 closes. <a class="quick-src" href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" target="_blank" rel="noopener noreferrer">[TechCrunch]</a></p>
+          </div>
+        </article>
+        <article class="quick-row">
+          <span class="quick-cat">AGENTS</span>
+          <div class="quick-body">
+            <h3><a href="https://alphasignal.ai/news/ai-agents-have-human-level-access-can-teams-control-what-they-do" target="_blank" rel="noopener noreferrer">Human-Level Agent Access Outpaces Controls</a></h3>
+            <p>An Ory survey finds 47% of technology and security decision-makers grant AI agents human-level or broader permissions; 51% of that group lack a key control, versus 24% granting narrower access. <a class="quick-src" href="https://alphasignal.ai/news/ai-agents-have-human-level-access-can-teams-control-what-they-do" target="_blank" rel="noopener noreferrer">[AlphaSignal (Ory survey)]</a></p>
+          </div>
+        </article>
+        <article class="quick-row">
+          <span class="quick-cat">INDUSTRY</span>
+          <div class="quick-body">
+            <h3><a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" target="_blank" rel="noopener noreferrer">Nvidia&#x27;s Startup Bets Span AI Labs and Robots</a></h3>
+            <p>Nvidia has invested in more than 100 AI startups since 2023; its largest bets span model labs, robotics, cloud infrastructure and defense, making the chip supplier a kingmaker. <a class="quick-src" href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" target="_blank" rel="noopener noreferrer">[TechCrunch]</a></p>
+          </div>
+        </article></div>
+    </section>
+    
+    <section id="malaysia" class="section">
+      <div class="section-header">
+        <span class="pill pill-amber">Malaysia Radar</span>
+        <h2 class="section-title">Local Companies &amp; Universities</h2>
+      </div>
+      <div class="panel watch-panel">
+        <span class="section-eyebrow">Watchlist Status</span>
+        <div class="watch-grid"><span class="watch-chip status-quiet"><strong>Glocomp</strong><span>quiet</span></span><span class="watch-chip status-quiet"><strong>Work-E</strong><span>quiet</span></span><span class="watch-chip status-quiet"><strong>Mr. Robot</strong><span>quiet</span></span><span class="watch-chip status-quiet"><strong>Eastworld</strong><span>quiet</span></span><span class="watch-chip status-quiet"><strong>SCL</strong><span>quiet</span></span><span class="watch-chip status-quiet"><strong>Jovix</strong><span>quiet</span></span><span class="watch-chip status-quiet"><strong>Robopreneur</strong><span>quiet</span></span><span class="watch-chip status-quiet"><strong>Aionic</strong><span>quiet</span></span><span class="watch-chip status-quiet"><strong>Stellaris Robotics</strong><span>quiet</span></span><span class="watch-chip status-quiet"><strong>Aura Humanoid Tech</strong><span>quiet</span></span></div>
+        <p class="watch-note">All 10 tracked Malaysian robotics and AI companies stayed quiet during the Dec 28–31 window; no verified local university robotics announcements surfaced, while Nexgram&#x27;s financing retreat dominated the ecosystem radar.</p>
+      </div>
+      <div class="stories-stack" style="margin-top:16px">
+        <article class="story-card">
+          <div class="story-content">
+            <div class="story-meta-row">
+              <div class="chip-row"><a class="chip" style="--chip-fg:#0F766E;--chip-bg:#F0FDFA;--chip-bd:#99F6E4" href="https://www.thestar.com.my/business/business-news/2026/12/28/nexgram-terminates-rm250mil-fund-raising-mandate-for-cyberjaya-ai-data-centre" target="_blank" rel="noopener noreferrer">The Star (Bernama)</a><a class="chip" style="--chip-fg:#1D4ED8;--chip-bg:#EFF6FF;--chip-bd:#BFDBFE" href="https://theedgemalaysia.com/node/831192" target="_blank" rel="noopener noreferrer">The Edge Malaysia</a></div>
+              <span class="meta-text">Malaysia Ecosystem</span>
+              <time class="meta-text">Dec 28, 2026</time>
+            </div>
+            <h3>Nexgram Scraps RM250 Million Financing Mandate for Cyberjaya AI Datacentre</h3>
+            <div class="prose"><p>Nexgram&#x27;s NNDC-I unit issued a 30-day notice terminating a June 29 MoU with MCI Capital for a mandate of up to RM250 million to finance a proposed 20 MW AI data centre at Neu Nexus Century City, Cyberjaya. Nexgram cited financing shortfalls and is weighing syndicated bank loans; its director Datuk Chan Chee Yan founded MCI.</p></div>
+            <div class="why-box why-amber"><strong>Why it matters:</strong> Malaysian AI data-centre projects face tighter financing scrutiny as deep-tech funding cools; governance links add investor risk.</div>
+          </div>
+        </article></div>
+      
+    </section>
+    <nav class="pager" aria-label="Adjacent editions"><a class="pager-card" href="../2026-12-28/"><span class="section-eyebrow">&larr; Previous Edition</span><strong>Dutch Court Orders Meta to Halt Smart Glasses Sales Over Bystander Privacy</strong><span class="meta-text">Monday, December 28, 2026</span></a></nav>
+  </main>
+
+  <footer class="site-footer">
+    <a href="../../">&larr; Back to Archive</a>
+    <span>Thursday, December 31, 2026 &middot; <a href="robotics_ai_newsletter_2026-12-31.pdf">Download 6-page A4 PDF (1.2 MB)</a></span>
+  </footer>
+
+  
+<div id="playerDock" class="player-dock" aria-label="Podcast player">
+  <div class="player-inner">
+    <div class="player-info">
+      <div id="pEyebrow" class="player-eyebrow">Podcast</div>
+      <div id="pTitle" class="player-title">Select an episode to play</div>
+    </div>
+    <div class="player-center">
+      <div class="player-controls">
+        <button class="p-btn" id="pBack" type="button" title="Back 15 seconds">-15s</button>
+        <button class="p-btn p-play" id="pToggle" type="button" aria-label="Play or pause">
+          <svg id="pIconPlay" width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5l9.5 5.5L4 13.5V2.5z"/></svg>
+          <svg id="pIconPause" width="14" height="14" viewBox="0 0 16 16" fill="currentColor" style="display:none"><rect x="3.5" y="2.5" width="3.2" height="11" rx="0.8"/><rect x="9.3" y="2.5" width="3.2" height="11" rx="0.8"/></svg>
+        </button>
+        <button class="p-btn" id="pFwd" type="button" title="Forward 30 seconds">+30s</button>
+      </div>
+      <div class="player-progress-row">
+        <span id="pCur">0:00</span>
+        <input id="pSeek" class="player-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek audio" />
+        <span id="pDur">0:00</span>
+      </div>
+    </div>
+    <div class="player-right">
+      <button class="p-btn p-rate" id="pRate" type="button" title="Playback speed">1x</button>
+      <a class="p-btn p-link p-link-issue" id="pDownload" href="#" download title="Download MP3">MP3</a>
+      <button class="p-btn" id="pClose" type="button" aria-label="Close player">&times;</button>
+    </div>
+  </div>
+  <audio id="pAudio" preload="metadata"></audio>
+</div>
+<script>
+(function () {
+  var dock = document.getElementById('playerDock');
+  var audio = document.getElementById('pAudio');
+  var toggle = document.getElementById('pToggle');
+  var iPlay = document.getElementById('pIconPlay');
+  var iPause = document.getElementById('pIconPause');
+  var seek = document.getElementById('pSeek');
+  var cur = document.getElementById('pCur');
+  var dur = document.getElementById('pDur');
+  var pTitle = document.getElementById('pTitle');
+  var pEyebrow = document.getElementById('pEyebrow');
+  var pRate = document.getElementById('pRate');
+  var pDl = document.getElementById('pDownload');
+  var rates = [1, 1.25, 1.5, 2];
+  var rateIdx = 0;
+  var activeSrc = '';
+
+  function fmt(sec) {
+    if (!isFinite(sec) || sec < 0) return '0:00';
+    var m = Math.floor(sec / 60);
+    var s = Math.floor(sec % 60);
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  function syncButtons() {
+    var playing = !audio.paused && !audio.ended;
+    iPlay.style.display = playing ? 'none' : 'block';
+    iPause.style.display = playing ? 'block' : 'none';
+    document.querySelectorAll('[data-play-src]').forEach(function (el) {
+      var match = el.getAttribute('data-play-src') === activeSrc && playing;
+      el.classList.toggle('is-playing', match);
+      var lbl = el.querySelector('.play-label');
+      if (lbl) lbl.textContent = match ? 'Pause' : (el.getAttribute('data-default-label') || 'Listen');
+    });
+  }
+
+  function playTrack(src, title, eyebrow) {
+    if (!src) return;
+    dock.classList.add('is-open');
+    document.body.classList.add('has-player-open');
+    if (activeSrc === src) {
+      if (audio.paused) audio.play().catch(function () {});
+      else audio.pause();
+      return;
+    }
+    activeSrc = src;
+    audio.src = src;
+    audio.playbackRate = rates[rateIdx];
+    pTitle.textContent = title || 'Robotics & AI Brief Podcast';
+    pEyebrow.textContent = eyebrow || 'Podcast';
+    pDl.href = src;
+    audio.play().catch(function () {});
+    syncButtons();
+  }
+
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest('[data-play-src]');
+    if (!btn) return;
+    ev.preventDefault();
+    playTrack(
+      btn.getAttribute('data-play-src'),
+      btn.getAttribute('data-play-title'),
+      btn.getAttribute('data-play-eyebrow')
+    );
+  });
+
+  toggle.addEventListener('click', function () {
+    if (!activeSrc) return;
+    if (audio.paused) audio.play().catch(function () {});
+    else audio.pause();
+  });
+  document.getElementById('pBack').addEventListener('click', function () {
+    audio.currentTime = Math.max(0, audio.currentTime - 15);
+  });
+  document.getElementById('pFwd').addEventListener('click', function () {
+    audio.currentTime = Math.min(audio.duration || Infinity, audio.currentTime + 30);
+  });
+  pRate.addEventListener('click', function () {
+    rateIdx = (rateIdx + 1) % rates.length;
+    audio.playbackRate = rates[rateIdx];
+    pRate.textContent = rates[rateIdx] + 'x';
+  });
+  document.getElementById('pClose').addEventListener('click', function () {
+    audio.pause();
+    dock.classList.remove('is-open');
+    document.body.classList.remove('has-player-open');
+    syncButtons();
+  });
+  seek.addEventListener('input', function () {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      audio.currentTime = (parseFloat(seek.value) / 100) * audio.duration;
+    }
+  });
+  audio.addEventListener('timeupdate', function () {
+    cur.textContent = fmt(audio.currentTime);
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      dur.textContent = fmt(audio.duration);
+      seek.value = ((audio.currentTime / audio.duration) * 100).toFixed(2);
+    }
+  });
+  audio.addEventListener('loadedmetadata', function () { dur.textContent = fmt(audio.duration); });
+  audio.addEventListener('play', syncButtons);
+  audio.addEventListener('pause', syncButtons);
+  audio.addEventListener('ended', syncButtons);
+})();
+</script>
+
+</body>
+</html>
